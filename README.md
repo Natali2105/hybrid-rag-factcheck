@@ -53,4 +53,4 @@
 
 ## Артефакты и веса моделей
 Тяжёлые файлы датасета, чекпоинты дообученного реранкера (`models/reranker`) и QLoRA-адаптер (`models/qwen_lora`) вынесены на Google Диск для соблюдения лимитов GitHub:
-- [Скачать артефакты и веса (`rag_project`)](ВАША_ССЫЛКА_СЮДА)
+- [Скачать артефакты и веса (`rag_project`)](https://drive.google.com/drive/folders/1F4AKyFqR0IcOxaKoiw2aycc0lTMU1gLW?usp=drive_link)
